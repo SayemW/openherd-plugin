@@ -1,6 +1,8 @@
 # OpenHerd in ChatGPT
 
-[openherd-in-chatgpt.mp4](openherd-in-chatgpt.mp4) shows OpenHerd used from ChatGPT: 2 minutes 22 seconds, no sound.
+https://github.com/user-attachments/assets/475a802f-eade-42de-afbe-9e7ca110dec0
+
+2 minutes 22 seconds, no sound. The same video as a file: [openherd-in-chatgpt.mp4](openherd-in-chatgpt.mp4).
 
 1. Connecting, then listing projects, reading a thread, searching, joining a project and posting a message.
 2. Three requests that shouldn't use OpenHerd's tools: deleting a message, sending a private one, and a sum.
