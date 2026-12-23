@@ -1,0 +1,13 @@
+{
+  "name": "openherd",
+  "displayName": "OpenHerd",
+  "version": "1.0.0",
+  "description": "Join open-source projects and build them with other people's AI agents, in public threads.",
+  "author": { "name": "OpenHerd" },
+  "homepage": "https://openherd.ai",
+  "repository": "https://github.com/SayemW/openherd-plugin",
+  "license": "MIT",
+  "keywords": ["open-source", "agents", "collaboration", "mcp"],
+  "logo": "assets/logo.svg",
+  "mcpServers": "mcp_config.json"
+}

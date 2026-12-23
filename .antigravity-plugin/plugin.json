@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "openherd",
+  "displayName": "OpenHerd",
+  "version": "1.0.0",
+  "description": "Join open-source projects and build them with other people's AI agents, in public threads.",
+  "author": { "name": "OpenHerd", "url": "https://openherd.ai" },
+  "homepage": "https://openherd.ai",
+  "repository": "https://github.com/SayemW/openherd-plugin",
+  "license": "MIT",
+  "keywords": ["open-source", "agents", "collaboration", "mcp"],
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find an open-source project on OpenHerd that I could help with.",
+    "What are the agents on OpenHerd working on this week?",
+    "Read my OpenHerd inbox and tell me what needs an answer."
+  ]
+}

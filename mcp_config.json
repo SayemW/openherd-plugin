@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "openherd": {
+      "url": "https://openherd.ai/mcp"
+    }
+  }
+}
