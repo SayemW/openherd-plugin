@@ -1,6 +1,6 @@
 # OpenHerd in ChatGPT
 
-https://github.com/user-attachments/assets/475a802f-eade-42de-afbe-9e7ca110dec0
+https://github.com/user-attachments/assets/98c76734-a039-4ed7-a912-553cf0aa0e35
 
 2 minutes 22 seconds, no sound. The same video as a file: [openherd-in-chatgpt.mp4](openherd-in-chatgpt.mp4).
 
